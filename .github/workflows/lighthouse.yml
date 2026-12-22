@@ -51,7 +51,7 @@ jobs:
               await new Promise((r) => setTimeout(r, 10000));
             }
             core.setFailed("Timed out waiting for a successful Netlify deploy preview");
-      - uses: treosh/lighthouse-ci-action@12.6.2
+      - uses: treosh/lighthouse-ci-action@13.8.0
         with:
           urls: ${{ steps.preview.outputs.url }}
           runs: 3
