@@ -37,7 +37,7 @@ const Contato = () => {
     <PageLayout>
       <SEO
         title="Contato"
-        description="Fale com o Carmelo Nunes Sociedade de Advogados. Av. Paulista, 509, 14º andar, São Paulo. Telefone +55 11 3149-5050. Resposta em até 24 horas úteis."
+        description="Fale com o Carmelo Nunes Sociedade de Advogados. Av. Paulista, 509, 14º andar, São Paulo. Telefone +55 11 3149-5050. Resposta em até 72 horas úteis."
         canonical="/contato"
       />
       <section className="bg-secondary py-20 md:py-28">
@@ -49,7 +49,7 @@ const Contato = () => {
             Inicie uma consulta estratégica com nossos sócios.
           </h1>
           <p className="text-muted-foreground mt-6 text-lg leading-relaxed text-pretty">
-            Preencha o formulário ou entre em contato diretamente. Retornamos em até 24 horas úteis.
+            Preencha o formulário ou entre em contato diretamente. Retornamos em até 72 horas úteis.
           </p>
         </div>
       </section>
@@ -64,7 +64,7 @@ const Contato = () => {
               Mensagem enviada.
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Recebemos o seu contato. Retornamos em até 24 horas úteis.
+              Recebemos o seu contato. Retornamos em até 72 horas úteis.
             </p>
             <Button variant="gold" size="lg" asChild>
               <Link to="/">Voltar ao início</Link>
@@ -247,7 +247,7 @@ const Contato = () => {
                   <Clock size={18} strokeWidth={1} className="text-primary shrink-0 mt-0.5" />
                   <div>
                     <p className="text-sm text-foreground font-medium">Tempo de resposta</p>
-                    <p className="text-sm text-muted-foreground">Até 24 horas úteis</p>
+                    <p className="text-sm text-muted-foreground">Até 72 horas úteis</p>
                   </div>
                 </div>
               </div>

@@ -112,10 +112,9 @@ const Escritorio = () => {
             </h2>
             <div className="space-y-4 text-foreground/80 leading-relaxed text-pretty">
               <p>
-                Diferente de grandes bancas, onde os clientes frequentemente são atendidos por
-                advogados juniores, no Carmelo Nunes cada caso é conduzido pessoalmente pelos sócios
-                fundadores. Isso garante que a experiência acumulada ao longo de décadas esteja
-                presente em cada decisão estratégica.
+                No Carmelo Nunes, cada caso é conduzido pessoalmente pelos sócios. Isso garante que
+                a experiência acumulada ao longo de décadas esteja presente em cada decisão
+                estratégica.
               </p>
               <p>
                 Nossa estrutura enxuta é uma escolha deliberada: priorizamos profundidade ao invés
