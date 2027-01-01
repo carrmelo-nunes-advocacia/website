@@ -57,7 +57,7 @@ const areas = [
 
 const diferenciais = [
   "Tradição desde 1973 com atuação ininterrupta no Direito Empresarial",
-  "Atuação direta e pessoal dos sócios fundadores em cada caso",
+  "Atuação direta e pessoal dos sócios em cada caso",
   "Visão preventiva que antecipa riscos e evita litígios desnecessários",
   "Experiência consolidada em conflitos societários complexos",
   "Assessoria personalizada e sob medida para cada cliente",
@@ -171,7 +171,7 @@ const Index = () => {
               className="mt-6 flex items-center gap-2 text-primary text-sm"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-primary" />
-              Atuação técnica e direta dos sócios fundadores.
+              Atuação técnica e direta dos sócios.
             </motion.div>
 
             <motion.ul
@@ -226,9 +226,9 @@ const Index = () => {
             </h2>
             <div className="mt-6 space-y-4 text-foreground/70 leading-relaxed text-pretty">
               <p>
-                Não somos uma linha de montagem jurídica. No Carmelo Nunes, a estratégia do seu
-                negócio é desenhada pelos sócios fundadores, profissionais com décadas de
-                experiência e profundo conhecimento das dinâmicas empresariais.
+                No Carmelo Nunes, a estratégia do seu negócio é desenhada pelos próprios sócios,
+                profissionais com décadas de experiência e profundo conhecimento das dinâmicas
+                empresariais.
               </p>
               <p>
                 Unimos a solidez de 1973 à agilidade das demandas contemporâneas. Cada caso recebe

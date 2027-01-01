@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { z } from "zod";
-import { CheckCircle2, Phone, MapPin, Clock } from "lucide-react";
+import { CheckCircle2, Phone, MapPin, Clock, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import PageLayout from "@/components/PageLayout";
 import Section from "@/components/Section";
@@ -499,6 +499,24 @@ const Agendamento = () => {
                       className="text-sm text-muted-foreground hover:text-primary transition-colors"
                     >
                       +55 11 3149-5050
+                    </a>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <MessageCircle
+                    size={18}
+                    strokeWidth={1}
+                    className="text-primary shrink-0 mt-0.5"
+                  />
+                  <div>
+                    <p className="text-sm text-foreground font-medium">WhatsApp</p>
+                    <a
+                      href="https://wa.me/5511920621241"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                    >
+                      +55 11 92062-1241
                     </a>
                   </div>
                 </div>

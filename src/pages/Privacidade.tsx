@@ -30,12 +30,12 @@ const Privacidade = () => (
         </p>
         <p className="text-muted-foreground leading-relaxed">
           A Carmelo Nunes Sociedade de Advogados ("Carmelo Nunes" ou "Escritório"), inscrita no CNPJ
-          sob o nº [__.___.___/____-__] com sede na Av.
-          Paulista, 509, 14º andar, São Paulo/SP, CEP 01311-000, valoriza a privacidade dos
-          clientes, potenciais clientes e demais pessoas que se relacionam com o Escritório, e se
-          compromete a proteger as informações pessoais coletadas durante o uso de nosso site e a
-          prestação de nossos serviços jurídicos, em conformidade com a Lei Geral de Proteção de
-          Dados (LGPD) e com o dever de sigilo profissional que rege a advocacia.
+          sob o nº 11.015.106/0001-85, com sede na Av. Paulista, 509, 14º andar, São Paulo/SP, CEP
+          01311-000, valoriza a privacidade dos clientes, potenciais clientes e demais pessoas que
+          se relacionam com o Escritório, e se compromete a proteger as informações pessoais
+          coletadas durante o uso de nosso site e a prestação de nossos serviços jurídicos, em
+          conformidade com a Lei Geral de Proteção de Dados (LGPD) e com o dever de sigilo
+          profissional que rege a advocacia.
         </p>
         <p className="text-muted-foreground leading-relaxed">
           Esta Política de Privacidade descreve como coletamos, usamos, compartilhamos e protegemos
@@ -382,7 +382,7 @@ const Privacidade = () => (
             </strong>
           </p>
           <p className="text-muted-foreground leading-relaxed">
-            Encarregado (DPO): [Nome do sócio responsável]
+            Encarregado (DPO): Frederico Augusto Cavalheiro e Carmelo Nunes
           </p>
           <p className="text-muted-foreground leading-relaxed">
             E-mail: privacidade@carmelonunes.com.br

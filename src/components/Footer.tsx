@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Phone } from "lucide-react";
+import { MessageCircle, Phone } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -49,6 +49,15 @@ const Footer = () => {
               >
                 <Phone size={14} strokeWidth={1} />
                 +55 11 3149-5050
+              </a>
+              <a
+                href="https://wa.me/5511920621241"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-primary transition-colors"
+              >
+                <MessageCircle size={14} strokeWidth={1} />
+                +55 11 92062-1241 (WhatsApp)
               </a>
               <p>Av. Paulista, 509, 14º andar</p>
               <p>Bela Vista, São Paulo/SP</p>
